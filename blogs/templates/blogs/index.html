@@ -9,6 +9,12 @@
 <body>
 <div class="container mt-5">
     <h1 class="mb-4">Blog Posts</h1>
+    <form class="mb-4" method="get" action="" role="search">
+        <div class="input-group">
+            <input type="text" class="form-control" name="query" placeholder="Search blogs..." value="{{ request.GET.query }}">
+            <button class="btn btn-outline-primary" type="submit">Search</button>
+        </div>
+    </form>
     <div class="row">
         {% for post in posts %}
         <div class="col-md-6 mb-4">
